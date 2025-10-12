@@ -86,8 +86,8 @@
 	  (tape-light-cyan      "#4DD0E1")
 	  
       (tape-light-green-x   "#73c936")
-	  (tape-light-green-2   "#009688")
-	  ;;(tape-light-green-2   "#c0ca33")
+	  ;;(tape-light-green-2   "#009688")
+	  (tape-light-green-2   "#98971a")
 	  (tape-light-green-1   "#cddc39")
 	  (tape-light-green     "#d4e157")
 	  
@@ -139,6 +139,7 @@
                                     :background tape-light-red))))
    `(tooltip ((t ,(list :background tape-light-bg+4
                         :foreground tape-light-white))))
+   `(header-line ((t (:background nil :foreground nil))))
 
    
    ;; Compilation
